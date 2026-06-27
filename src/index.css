@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Satoshi", "sans-serif";
+  /* --breakpoint-3xl: 1920px; */
+
+  --color-back-dark: rgb(16, 18, 19);
+  --color-back-light: rgb(36, 37, 41);
+  --color-back-medium: rgb(64, 65, 60);
+
+  --color-front-dark: rgb(254, 254, 254);
+  --color-front-light: rgb(174, 176, 178);
+  --color-front-medium: red;
+  --color-pri: rgb(254, 130, 55);
+  --color-sec: rgb(30, 30, 252);
+
+  --color-chart1: rgb(254, 130, 55);
+  --color-chart2: blue;
+
+
+  --color-avocado-100: oklch(0.99 0 0);
+  --color-avocado-200: oklch(0.98 0.04 113.22);
+  --color-avocado-300: oklch(0.94 0.11 115.03);
+  --color-avocado-400: oklch(0.92 0.19 114.08);
+  --color-avocado-500: oklch(0.84 0.18 117.33);
+  --color-avocado-600: oklch(0.53 0.12 118.34);
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+  /* ... */
+}
+
+.testtt {
+  color: rgb(250, 167, 12);
+  background-color: rgb(30, 30, 252);
+}
+
+body {
+  margin: 0;
+  background-color: --color-back-dark;
+  font-family: Roboto;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top);
+  color-scheme: dark light;
+}
+
+.safe-header {
+  padding-top: var(--safe-area-inset-top);
+}
+
+.above-footer {
+  margin-bottom: var(--safe-area-inset-bottom);
+  padding-bottom: 70px;
+  position: fixed;
+  bottom: 0px;
+
+}

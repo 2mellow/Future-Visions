@@ -1,0 +1,116 @@
+.app-guide {
+    font-family: system-ui, sans-serif;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* Headings */
+.app-guide h1,
+.app-guide h2,
+.app-guide h3,
+.app-guide h4 {
+    font-weight: 700;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.app-guide h1 {
+    font-size: 2rem;
+}
+
+.app-guide h2 {
+    font-size: 1.5rem;
+}
+
+.app-guide h3 {
+    font-size: 1.25rem;
+}
+
+.app-guide h4 {
+    font-size: 1.1rem;
+}
+
+/* Paragraphs */
+.app-guide p {
+    margin-bottom: 1rem;
+}
+
+/* Lists */
+.app-guide ul,
+.app-guide ol {
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.app-guide ul li {
+    list-style-type: disc;
+    margin-bottom: 0.5rem;
+}
+
+.app-guide ol li {
+    list-style-type: decimal;
+    margin-bottom: 0.5rem;
+}
+
+/* Strong & Emphasis */
+.app-guide strong {
+    font-weight: bold;
+    /* color: #111827; */
+    /* Tailwind's gray-900 */
+}
+
+.app-guide em {
+    font-style: italic;
+    /* color: #4b5563; */
+    /* Tailwind's gray-600 */
+}
+
+/* Code */
+.app-guide code {
+    background-color: #f3f4f6;
+    /* Tailwind's gray-100 */
+    font-family: monospace;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+/* Blockquote */
+.app-guide blockquote {
+    border-left: 4px solid #d1d5db;
+    /* Tailwind's gray-300 */
+    padding-left: 1rem;
+    color: #6b7280;
+    /* Tailwind's gray-500 */
+    font-style: italic;
+    margin: 1rem 0;
+}
+
+/* Images */
+.app-guide img {
+    max-width: 100%;
+    border-radius: 0.5rem;
+    margin: 1rem 0;
+}
+
+/* Tables */
+.app-guide table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+.app-guide th,
+.app-guide td {
+    border: 1px solid #e5e7eb;
+    /* Tailwind's gray-200 */
+    padding: 0.5rem;
+    text-align: left;
+}
+
+.app-guide th {
+    background-color: #f9fafb;
+    /* Tailwind's gray-50 */
+    font-weight: 600;
+}
